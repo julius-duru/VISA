@@ -5,8 +5,10 @@ python-multipart
 scikit-learn
 pandas
 numpy
-pdfplumbe
+pdfplumber
 Pillow
 pytesseract
 joblib
 streamlit
+requests
+plotly
